@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "caniuse-lite": "^1.0.30001734",
+    "face-api.js": "^0.20.0",
+    "firebase": "^12.1.0"
+  }
+}
